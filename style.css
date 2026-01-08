@@ -1,0 +1,75 @@
+*{
+    font-family: "Inter";
+}
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    
+#nav-list ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+#nav-list ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+}
+.green-btn{
+    background-color: #30B868;
+    border: none;
+    border-radius: 4px;
+    color: #ffffff;
+    padding: 16px 12px;
+    display:flex;             
+    align-items: center;
+    cursor: pointer;
+    
+}
+#banner{
+    background-image: url('assets/hero-bg.png');
+    background-size:cover ;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 1600px;
+    height: 674px;
+    display: flex;           
+    flex-direction: column;     
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+}
+#banner h4{
+    font-size: 16px;
+    color: #30B868;
+}
+#banner h1{
+    color: #ffffff;
+}
+#banner h1 span{
+    color: #30B868;
+}
+#banner p{
+    color: #ffffff;
+    font-size: 18px;
+}
+.banner-btn{
+    display: flex;
+    gap: 15px;   
+    
+}
+#transparent-btn{
+    background-color: transparent;
+    border-color: #ffffff;
+    border-radius: 4px;
+    color: #ffffff;
+    padding: 16px 12px;
+    cursor: pointer;
+}
