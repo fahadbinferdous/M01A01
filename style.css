@@ -22,23 +22,17 @@ header{
     width: 139px;
     height: 60px;
 }        
-#nav-list ul{
-    display: flex;
-    list-style: none;
-    gap: 32px;
-    
-    padding: 0;
-    margin: 0;    
-}
 
-#nav-list ul li a{
+
+#nav-list a{
     text-decoration: none;
     color: black;
     font-size: 16px;
-    
-}
+    padding: 0;
+    margin:0 32px ;
+}  
 
-.green-btn{
+#nav-green-btn{
     background-color: #30B868;
     border: none;
     border-radius: 4px;
@@ -51,6 +45,8 @@ header{
     cursor: pointer;
     width: 164px;
     height: 44px;
+    box-shadow:0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    
     
 }
 /*Banner Section*/
@@ -112,6 +108,8 @@ header{
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    box-shadow:0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    gap: 10px;
 }
 #transparent-btn{
     background-color: transparent;
@@ -124,15 +122,20 @@ header{
     display:flex;             
     justify-content: center;
     align-items: center;
+    gap: 10px;
     cursor: pointer;
     
 }
 /*Notes Section*/
+#notes{
+    margin: 0px 120px;
+}
 #notes h1{
     font-size: 48px;
     font-weight: bold;
     text-align: center;
     padding-top: 60px;
+    
 }
 
 #notes p{
@@ -140,17 +143,29 @@ header{
     color: #627382;
     text-align: center;
     padding-top: 16px;
+    padding-bottom: 44px;
 }
 
 #notes-cards {
     display: flex;
-    align-items:center ;
-    justify-content: center;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
 }
 
 .note-card {
-    align-items:center ;
-    justify-content:center ;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+
+
 }
 
 .icon-bg {
@@ -161,6 +176,7 @@ header{
     display: flex;
     align-items: center;
     justify-content: center;
+
 }
 
 .notes-icon {
@@ -168,6 +184,7 @@ header{
     height: 32px;
 } 
 .icon-caption{
+    text-align: center;
     justify-content: center;
     align-items: center;
 }  
@@ -177,27 +194,44 @@ header{
     display: flex;
     align-items: center;
     justify-content: space-around;
+    margin: 120px 120px;
     
 }
 #second-brain-txt h6{
     color: #30B868;
     font-size: 16px;
+    margin-bottom: 16px;
 }
 #second-brain-txt h1{
     font-size: 48px;
+    margin-bottom: 16px;
 }
 #second-brain-txt p{
     font-size: 16px;
     color: #627382;
+    margin-bottom: 40px;
 }
 #second-brain-txt ul li{
     list-style: none;
     font-size: 16px;
-    color: #001931
+    color: #001931;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px; 
 }
 /*Early Access Section*/
 #early-access{
+    background-color: #F7F6F2;
+    width: 1360px;
+    height: 385px;
+    margin: 2px auto 120px;
+    align-items: center;
     text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 #early-access h1{
@@ -218,11 +252,12 @@ header{
     align-items: center;
     justify-content: center;
     padding: 12px 16px;
+    box-shadow:0px 10px 20px 0px rgba(0, 0, 0, 0.15);
     cursor: pointer;
     
 }
 /*Footer Section*/
-#ftr{
+footer{
     background-color: #001931;
     height: 348px;
     width: 100%;
@@ -231,12 +266,19 @@ header{
     display: flex;
     justify-content:space-between;
     align-items: center;
+    padding: 100px 100px;
 }
 #social-links h4{
     color: #ffffff;
+    margin-bottom: 10px;
+}
+#social-links a{
+    margin-right: 10px;
+    
 }
 #copyright{
     color: #ffffff;
     text-align: center;
     align-items: center;
+    padding: 20 0;
 }
